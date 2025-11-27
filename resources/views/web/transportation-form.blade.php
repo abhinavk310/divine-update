@@ -21,8 +21,9 @@
         <container>
             <div class="row justify-content-center">
                 <div class="col-lg-6 col-11">
-                    <form class="trans-form" method="POST" action="{{ route('transportation-form.submit') }}">
-                        @csrf
+                    {{-- <form class="trans-form" method="POST" action="{{ route('transportation-form.submit') }}"> --}}
+                        {{-- @csrf --}}
+                    <form class="trans-form" method="POST" action="https://formspree.io/f/mvgjzjon">
                         <div class="row justify-content-center">
                             <div class="col-lg-12">
                                 <div class="form-cont">

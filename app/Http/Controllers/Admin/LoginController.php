@@ -29,7 +29,8 @@ class LoginController extends Controller
 
         if (Auth::guard('admin')->attempt($credentials )) {
 
-            return redirect()->intended('/admin/dashboard');
+            // return redirect()->intended('/admin/dashboard');
+            return redirect()->intended('/admin/gallery/list');
         }
         return back()->withInput($request->only('email', 'remember'))->with('login_error','Username or password incorrect');
     }

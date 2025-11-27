@@ -136,8 +136,10 @@
                                         </div>
                                     </div>
                                 </div>
-                                <form action="{{ route('tourform.submit') }}" class="page-form" method="post">
-                                    @csrf
+                                {{-- <form action="{{ route('tourform.submit') }}" class="page-form" method="post">
+                                    @csrf --}}
+                                <form action="https://formspree.io/f/mwpdvdkd" class="page-form" method="post">
+                                   
                                     <div class="row">
 
                                         {{-- Package Name --}}

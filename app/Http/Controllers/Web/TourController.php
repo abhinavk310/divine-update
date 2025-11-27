@@ -170,7 +170,8 @@ public function categoryGrid($category)
 		'assam-meghalaya-arunachal' => 'Assam, Meghalaya & Arunachal Pradesh',
 		'assam-meghalaya' => 'Assam & Meghalaya',
 		'meghalaya-arunachal-pradesh' => 'Meghalaya & Arunachal Pradesh',
-		'assam-arunachal-pradesh' => 'Assam & Arunachal Pradesh',
+		'assam-arunachal-pradesh' => 'Assam & Arunachal Pradesh',   
+		'arunachal-pradesh' => 'Arunachal Pradesh',
 	];
 
 	$packageQuery = \App\Models\Package::query();

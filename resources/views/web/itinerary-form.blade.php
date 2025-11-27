@@ -96,8 +96,10 @@
                             </div>
                         </div>
                     </form> --}}
-                    <form class="trans-form" method="POST" action="{{ route('web.itinerary.submit') }}">
-                        @csrf
+                    {{-- <form class="trans-form" method="POST" action="{{ route('web.itinerary.submit') }}">
+                        @csrf --}}
+                    <form class="trans-form" method="POST" action="https://formspree.io/f/mwpdvdkd">
+                        
                         <div class="row justify-content-center">
 
                             <!-- Package Heading -->

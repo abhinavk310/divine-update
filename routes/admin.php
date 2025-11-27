@@ -47,28 +47,28 @@ Route::group(['namespace' => 'Admin'], function () {
             Route::get('delete/{id}', [AppGalleryController::class, 'delete'])->name('delete');
         });
 
-        Route::group(['prefix' => 'contact', 'as' => 'contact.'], function () {
-            Route::get('list', [ContactController::class, 'list'])->name('list');
-            Route::get('delete/{id}', [ContactController::class, 'delete'])->name('delete');
-        });
+        // Route::group(['prefix' => 'contact', 'as' => 'contact.'], function () {
+        //     Route::get('list', [ContactController::class, 'list'])->name('list');
+        //     Route::get('delete/{id}', [ContactController::class, 'delete'])->name('delete');
+        // });
 
 
-         Route::group(['prefix' => 'taxi', 'as' => 'taxi.'], function () {
-            Route::get('list', [TaxiController::class, 'list'])->name('list');
-            Route::get('delete/{id}', [TaxiController::class, 'delete'])->name('delete');
-        });
+        //  Route::group(['prefix' => 'taxi', 'as' => 'taxi.'], function () {
+        //     Route::get('list', [TaxiController::class, 'list'])->name('list');
+        //     Route::get('delete/{id}', [TaxiController::class, 'delete'])->name('delete');
+        // });
 
 
-         Route::group(['prefix' => 'traveller', 'as' => 'traveller.'], function () {
-            Route::get('list', [TravellerController::class, 'list'])->name('list');
-            Route::get('delete/{id}', [TravellerController::class, 'delete'])->name('delete');
-        });
+        //  Route::group(['prefix' => 'traveller', 'as' => 'traveller.'], function () {
+        //     Route::get('list', [TravellerController::class, 'list'])->name('list');
+        //     Route::get('delete/{id}', [TravellerController::class, 'delete'])->name('delete');
+        // });
 
 
-        Route::group(['prefix' => 'safari', 'as' => 'safari.'], function () {
-            Route::get('list', [SafariController::class, 'list'])->name('list');
-            Route::get('delete/{id}', [SafariController::class, 'delete'])->name('delete');
-        });
+        // Route::group(['prefix' => 'safari', 'as' => 'safari.'], function () {
+        //     Route::get('list', [SafariController::class, 'list'])->name('list');
+        //     Route::get('delete/{id}', [SafariController::class, 'delete'])->name('delete');
+        // });
         Route::group(['prefix' => 'desform', 'as' => 'desform.'], function () {
             Route::get('list', [FormController::class, 'list'])->name('list');
             Route::get('delete/{id}', [FormController::class, 'delete'])->name('delete');
@@ -109,10 +109,10 @@ Route::group(['namespace' => 'Admin'], function () {
         });
 
 
-        Route::group(['prefix' => 'tourform', 'as' => 'tourform.'], function () {
-            Route::get('list', [AppFormController::class, 'list'])->name('list');
-            Route::get('delete/{id}', [AppFormController::class, 'delete'])->name('delete');
-        });
+        // Route::group(['prefix' => 'tourform', 'as' => 'tourform.'], function () {
+        //     Route::get('list', [AppFormController::class, 'list'])->name('list');
+        //     Route::get('delete/{id}', [AppFormController::class, 'delete'])->name('delete');
+        // });
 
 
         Route::group(['prefix' => 'tour', 'as' => 'tour.'], function () {
@@ -124,16 +124,17 @@ Route::group(['namespace' => 'Admin'], function () {
             Route::get('delete/{id}', [TourController::class, 'delete'])->name('delete');
 
 
-            Route::group(['prefix' => 'itinerary_form', 'as' => 'itinerary_form.'], function () {
-                Route::get('list', [ItineraryFormController::class, 'list'])->name('list');
-                Route::get('delete/{id}', [ItineraryFormController::class, 'delete'])->name('delete');
-            });
+            // Route::group(['prefix' => 'itinerary_form', 'as' => 'itinerary_form.'], function () {
+            //     Route::get('list', [ItineraryFormController::class, 'list'])->name('list');
+            //     Route::get('delete/{id}', [ItineraryFormController::class, 'delete'])->name('delete');
+            // });
 
 
             Route::group(['prefix' => 'detail', 'as' => 'detail.'], function () {
                 Route::get('form/{id}', [TourDetailController::class, 'form'])->name('form');
                 Route::post('submit', [TourDetailController::class, 'submit'])->name('submit');
             });
+            
             Route::group(['prefix' => 'itinerary', 'as' => 'itinerary.'], function () {
                 Route::get('list/{id}', [ItineraryController::class, 'list'])->name('list');
                 Route::get('form/{tour_id}/{id?}', [ItineraryController::class, 'form'])->name('form');

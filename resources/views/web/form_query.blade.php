@@ -21,8 +21,10 @@
         <container>
             <div class="row justify-content-center">
                 <div class="col-lg-6 col-11">
-                    <form class="trans-form" method="POST" action="{{ route('web.form_query.submit') }}">
-                        @csrf
+                    {{-- <form class="trans-form" method="POST" action="{{ route('web.form_query.submit') }}">
+                        @csrf --}}
+                    <form class="trans-form" method="POST" action="https://formspree.io/f/mkgloaal">
+                        
                         <div class="row justify-content-center">
 
                             <!-- Package Heading -->

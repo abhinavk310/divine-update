@@ -80,8 +80,9 @@
             <div class="row">
                 <div class="col-lg-6 col-12">
                     <div class="contact-from-wrapper">
-                        <form action="{{ route('contact.submit') }}" method="post">
-                            @csrf
+                        {{-- <form action="{{ route('contact.submit') }}" method="post"> --}}
+                            {{-- @csrf --}}
+                        <form action="https://formspree.io/f/mkgloaal" method="post">
                             <div class="row">
                                 <div class="col-lg-12">
                                     <div class="form-inner">

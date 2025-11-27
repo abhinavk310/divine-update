@@ -171,10 +171,10 @@ public function categoryGrid($category)
 		'assam-meghalaya' => 'Assam & Meghalaya',
 		'meghalaya-arunachal-pradesh' => 'Meghalaya & Arunachal Pradesh',
 		'assam-arunachal-pradesh' => 'Assam & Arunachal Pradesh',   
-		'arunachal-pradesh' => 'Arunachal Pradesh',
+		'arunachal-pradesh' => 'Arunachal Pradesh', 
 	];
 
-	$packageQuery = \App\Models\Package::query();
+	$packageQuery = \App\Models\Package::query(); 
 
 	// 1) Try explicit map match first
 	if (isset($slugMap[$category])) {
